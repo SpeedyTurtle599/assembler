@@ -1,0 +1,9 @@
+# ninja log v7
+3	41	1755096377099166077	CMakeFiles/assembler.dir/src/main.s.o	67a0d6d9ec2ef669
+4	41	1755096377100354067	CMakeFiles/assembler.dir/src/syscalls.s.o	cec3a542b43451d6
+2	41	1755096377098538166	CMakeFiles/assembler.dir/src/lexer.s.o	90e0581c6f1025fb
+4	42	1755096377100072319	CMakeFiles/assembler.dir/src/parser.s.o	912933f1ade6209d
+4	41	1755096377100627231	CMakeFiles/assembler.dir/src/utils.s.o	8ed837fde5ee8d51
+3	42	1755096377099682323	CMakeFiles/assembler.dir/src/output.s.o	5fa077b6f4c6bad5
+1	42	1755096377097625050	CMakeFiles/assembler.dir/src/encoder.s.o	e751f83d1f71a00b
+0	4	1755096416743157550	assembler	426b5c2169590a21

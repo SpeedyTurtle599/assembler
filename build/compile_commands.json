@@ -1,0 +1,44 @@
+[
+{
+  "directory": "/Users/speedyturtle/Developer/assembler/build",
+  "command": "as -arch arm64 -mmacosx-version-min=11.0 -g -arch arm64 -isysroot /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -o CMakeFiles/assembler.dir/src/encoder.s.o -c /Users/speedyturtle/Developer/assembler/src/encoder.s",
+  "file": "/Users/speedyturtle/Developer/assembler/src/encoder.s",
+  "output": "/Users/speedyturtle/Developer/assembler/build/CMakeFiles/assembler.dir/src/encoder.s.o"
+},
+{
+  "directory": "/Users/speedyturtle/Developer/assembler/build",
+  "command": "as -arch arm64 -mmacosx-version-min=11.0 -g -arch arm64 -isysroot /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -o CMakeFiles/assembler.dir/src/lexer.s.o -c /Users/speedyturtle/Developer/assembler/src/lexer.s",
+  "file": "/Users/speedyturtle/Developer/assembler/src/lexer.s",
+  "output": "/Users/speedyturtle/Developer/assembler/build/CMakeFiles/assembler.dir/src/lexer.s.o"
+},
+{
+  "directory": "/Users/speedyturtle/Developer/assembler/build",
+  "command": "as -arch arm64 -mmacosx-version-min=11.0 -g -arch arm64 -isysroot /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -o CMakeFiles/assembler.dir/src/main.s.o -c /Users/speedyturtle/Developer/assembler/src/main.s",
+  "file": "/Users/speedyturtle/Developer/assembler/src/main.s",
+  "output": "/Users/speedyturtle/Developer/assembler/build/CMakeFiles/assembler.dir/src/main.s.o"
+},
+{
+  "directory": "/Users/speedyturtle/Developer/assembler/build",
+  "command": "as -arch arm64 -mmacosx-version-min=11.0 -g -arch arm64 -isysroot /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -o CMakeFiles/assembler.dir/src/output.s.o -c /Users/speedyturtle/Developer/assembler/src/output.s",
+  "file": "/Users/speedyturtle/Developer/assembler/src/output.s",
+  "output": "/Users/speedyturtle/Developer/assembler/build/CMakeFiles/assembler.dir/src/output.s.o"
+},
+{
+  "directory": "/Users/speedyturtle/Developer/assembler/build",
+  "command": "as -arch arm64 -mmacosx-version-min=11.0 -g -arch arm64 -isysroot /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -o CMakeFiles/assembler.dir/src/parser.s.o -c /Users/speedyturtle/Developer/assembler/src/parser.s",
+  "file": "/Users/speedyturtle/Developer/assembler/src/parser.s",
+  "output": "/Users/speedyturtle/Developer/assembler/build/CMakeFiles/assembler.dir/src/parser.s.o"
+},
+{
+  "directory": "/Users/speedyturtle/Developer/assembler/build",
+  "command": "as -arch arm64 -mmacosx-version-min=11.0 -g -arch arm64 -isysroot /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -o CMakeFiles/assembler.dir/src/syscalls.s.o -c /Users/speedyturtle/Developer/assembler/src/syscalls.s",
+  "file": "/Users/speedyturtle/Developer/assembler/src/syscalls.s",
+  "output": "/Users/speedyturtle/Developer/assembler/build/CMakeFiles/assembler.dir/src/syscalls.s.o"
+},
+{
+  "directory": "/Users/speedyturtle/Developer/assembler/build",
+  "command": "as -arch arm64 -mmacosx-version-min=11.0 -g -arch arm64 -isysroot /Applications/Xcode-beta.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -o CMakeFiles/assembler.dir/src/utils.s.o -c /Users/speedyturtle/Developer/assembler/src/utils.s",
+  "file": "/Users/speedyturtle/Developer/assembler/src/utils.s",
+  "output": "/Users/speedyturtle/Developer/assembler/build/CMakeFiles/assembler.dir/src/utils.s.o"
+}
+]
